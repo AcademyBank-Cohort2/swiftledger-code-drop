@@ -1,0 +1,4 @@
+2026-11-28 09:14:02 INFO  adapter started
+2026-11-28 09:14:03 INFO  connected to uat-core.swiftledger.example
+2026-11-28 11:02:47 WARN  slow response from core: 4.2 s
+2026-11-28 16:30:10 INFO  adapter stopped
